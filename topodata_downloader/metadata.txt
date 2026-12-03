@@ -10,11 +10,12 @@ about=Draw a rectangle on the map: the plugin finds the TOPODATA tiles (1° × 1
     Português: Desenhe um retângulo no mapa: o plugin encontra as folhas TOPODATA (1° × 1,5°) que intersectam a área, mostra quantos arquivos e quantos bytes serão baixados por produto e baixa os GeoTIFF originais do INPE (altitude, declividade e classes, curvaturas vertical e horizontal, orientação, forma de terreno, relevo sombreado, divisores e talvegues).
     Download em segundo plano, cancelável, com retomada validada de parciais e repetição limitada de falhas temporárias. Opcionalmente carrega cada arquivo como camada raster separada. Nenhum mosaico, recorte ou reprojeção é feito.
     Interface em inglês, com tradução para o português do Brasil conforme o idioma do QGIS. Dados: TOPODATA, Instituto Nacional de Pesquisas Espaciais (INPE), https://data.inpe.br/dados/topodata/
-version=0.2.0
+version=0.2.1
 author=Marcello Benigno Borges de Barros Filho
 email=benigno.marcello@gmail.com
 
-changelog=0.2.0 - Interface em inglês, com tradução para o português do Brasil (English user interface, Brazilian Portuguese translation).
+changelog=0.2.1 - Plugin deixa de ser experimental (no longer experimental).
+    0.2.0 - Interface em inglês, com tradução para o português do Brasil (English user interface, Brazilian Portuguese translation).
     0.1.2 - Documentação em português e inglês (documentation in Portuguese and English).
     0.1.1 - Descrição em inglês nos metadados (English description).
     0.1.0 - Versão inicial de desenvolvimento.
@@ -26,5 +27,5 @@ repository=https://github.com/marcellobenigno/topodata-downloader
 tags=topodata, inpe, srtm, dem, mde, declividade, curvatura, download, brasil, raster
 category=Raster
 icon=icons/icon.png
-experimental=True
+experimental=False
 deprecated=False

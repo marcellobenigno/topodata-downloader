@@ -19,8 +19,7 @@ do QGIS (os nomes de botões citados abaixo são os da tradução). Fonte dos da
 1. Gere o ZIP: `python scripts/make_zip.py` (cria `dist/topodata_downloader-<versão>.zip`; compila as
    traduções com o `lrelease`, ou use `--no-i18n` para usar os `.qm` já incluídos).
 2. No QGIS: *Complementos → Gerenciar e instalar complementos → Instalar a partir de ZIP*.
-   Escolha o ZIP e confirme. Como o plugin é experimental, marque *Mostrar também
-   complementos experimentais* nas configurações do gerenciador, se ele não aparecer.
+   Escolha o ZIP e confirme.
 
 Alternativa para desenvolvimento: copie a pasta `topodata_downloader/` para a pasta de
 complementos do perfil do QGIS e reinicie o QGIS (ou use o *Plugin Reloader*):

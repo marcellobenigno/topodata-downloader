@@ -3,6 +3,11 @@
 O formato segue [Keep a Changelog](https://keepachangelog.com/) e o projeto usa
 [Versionamento Semântico](https://semver.org/).
 
+## 0.2.1 - 2026-12-03
+
+- O plugin deixa de ser experimental (`experimental=False`); o README não pede mais para
+  mostrar os complementos experimentais.
+
 ## 0.2.0 - 2026-10-30
 
 - Interface em inglês (English user interface), como no `osmnx-routing-isochrones`, com
